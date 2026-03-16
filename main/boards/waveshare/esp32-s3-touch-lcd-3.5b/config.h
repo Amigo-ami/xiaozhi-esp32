@@ -74,5 +74,9 @@
 #define CAM_PIN_D6      GPIO_NUM_39
 #define CAM_PIN_D7      GPIO_NUM_21
 
+#define SD_PIN_D0       GPIO_NUM_9
+#define SD_PIN_CMD      GPIO_NUM_10
+#define SD_PIN_CLK      GPIO_NUM_11
+
 
 #endif // _BOARD_CONFIG_H_

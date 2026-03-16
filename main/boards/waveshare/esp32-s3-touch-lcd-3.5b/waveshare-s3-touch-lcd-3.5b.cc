@@ -23,6 +23,7 @@
 #include "esp_lcd_axs15231b.h"
 
 #include "custom_lcd_display.h"
+#include "custom_sdcard.h"
 
 #include <esp_lcd_touch_ft5x06.h>
 
@@ -306,6 +307,7 @@ public:
         InitializeI2c();
         InitializeTca9554();
 
+        auto& sdcard = CustomSdcard::GetInstance();
         InitializeAxp2101();
 #if PMIC_ENABLE  
         InitializePowerSaveTimer();
